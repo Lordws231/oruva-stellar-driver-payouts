@@ -1,0 +1,69 @@
+{
+  "network": "testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "rideId": "demo-ride-001",
+  "memo": "oruva:demo-ride-001",
+  "splitMinor": {
+    "driverMinor": 1550,
+    "platformMinor": 150,
+    "driverFareMinor": 1350,
+    "tipMinor": 200,
+    "totalMinor": 1700
+  },
+  "amountsTestnetXlm": {
+    "driver": "15.50",
+    "platform": "1.50"
+  },
+  "accounts": {
+    "source": "GD4O2C6H2GQ6YPXRHPJ2C3XUKKRQZGGKBGPHUWWJQTQIWWSGGJBWV4PY",
+    "driver": "GBJUXKV7UKT3W6GWHCUTA2Y6G2W3MDD6MXJOPJXFQNZJK4PDU6POMTNG",
+    "platform": "GDFDCJJWMWM3TEKX5FNLPX2CQAUIBGF7WI3FTEKICAK2WGVF2BOA3KCG"
+  },
+  "friendbotFunding": [
+    {
+      "label": "source",
+      "publicKey": "GD4O2C6H2GQ6YPXRHPJ2C3XUKKRQZGGKBGPHUWWJQTQIWWSGGJBWV4PY",
+      "friendbotTxHash": "d6e202804de312ac2f8b64b63cf78cc820958644b9b4a10e04f1693de93b07ac"
+    },
+    {
+      "label": "driver",
+      "publicKey": "GBJUXKV7UKT3W6GWHCUTA2Y6G2W3MDD6MXJOPJXFQNZJK4PDU6POMTNG",
+      "friendbotTxHash": "a577b2d325e85a07f547f1a58983957dad5b8f8e9f1f9fe1eaaa7f60cd432889"
+    },
+    {
+      "label": "platform",
+      "publicKey": "GDFDCJJWMWM3TEKX5FNLPX2CQAUIBGF7WI3FTEKICAK2WGVF2BOA3KCG",
+      "friendbotTxHash": "c8f42dc87f0295fbe609ddcd26fb6cfe1992577c5373c5738c5f3fd8f91fe003"
+    }
+  ],
+  "payoutTransaction": {
+    "hash": "311c3249d09459b0e7320ae8a592d8e7dfd9e7b20e7a60bdf70be6aae247f479",
+    "ledger": 6452825,
+    "createdAt": "2026-12-26T12:23:05Z",
+    "successful": true,
+    "sourceAccount": "GD4O2C6H2GQ6YPXRHPJ2C3XUKKRQZGGKBGPHUWWJQTQIWWSGGJBWV4PY",
+    "feeChargedStroops": "200",
+    "memo": "oruva:demo-ride-001",
+    "operations": [
+      {
+        "id": "27714672341843969",
+        "type": "payment",
+        "from": "GD4O2C6H2GQ6YPXRHPJ2C3XUKKRQZGGKBGPHUWWJQTQIWWSGGJBWV4PY",
+        "to": "GBJUXKV7UKT3W6GWHCUTA2Y6G2W3MDD6MXJOPJXFQNZJK4PDU6POMTNG",
+        "assetType": "native",
+        "amount": "15.5000000"
+      },
+      {
+        "id": "27714672341843970",
+        "type": "payment",
+        "from": "GD4O2C6H2GQ6YPXRHPJ2C3XUKKRQZGGKBGPHUWWJQTQIWWSGGJBWV4PY",
+        "to": "GDFDCJJWMWM3TEKX5FNLPX2CQAUIBGF7WI3FTEKICAK2WGVF2BOA3KCG",
+        "assetType": "native",
+        "amount": "1.5000000"
+      }
+    ],
+    "horizonUrl": "https://horizon-testnet.stellar.org/transactions/311c3249d09459b0e7320ae8a592d8e7dfd9e7b20e7a60bdf70be6aae247f479",
+    "explorerUrl": "https://stellar.expert/explorer/testnet/tx/311c3249d09459b0e7320ae8a592d8e7dfd9e7b20e7a60bdf70be6aae247f479"
+  },
+  "note": "Disposable Stellar testnet demo only. No mainnet funds. Secret keys were generated in memory and were not printed or stored."
+}

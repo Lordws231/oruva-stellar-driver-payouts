@@ -1,0 +1,14 @@
+{
+  "name": "oruva-stellar-driver-payout-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test",
+    "testnet": "node src/testnet-demo.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0"
+  }
+}
